@@ -1,6 +1,6 @@
 pytest-mock==3.14.0
 pre-commit==3.8.0
-pytest==8.2.2
+pytest==8.4.2
 pytest-django==4.8.0
 responses==0.25.3
 celery-types==0.22.0
